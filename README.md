@@ -20,6 +20,7 @@ to log information about the git environment.
 
 
 #### To install
+
 ```bash
 pip install fancylog
 ```
@@ -33,6 +34,7 @@ pip install fancylog[git]
 ```
 
 ```bash
+To enable logging when using the multiprocessing module, install the extra:
 pip install fancylog[multiprocessing]
 ```
 
